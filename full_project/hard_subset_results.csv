@@ -1,0 +1,13 @@
+Classifier,Model,Subset Size,Hard Subset Accuracy,Hard Subset Precision,Hard Subset Recall,Hard Subset F1
+Logistic Regression,M0,60,0.9,0.9062,0.9062,0.9062
+Logistic Regression,M1,60,0.8667,0.875,0.875,0.875
+Logistic Regression,M2,60,0.8667,0.875,0.875,0.875
+Logistic Regression,M3,60,0.9167,0.9355,0.9062,0.9206
+Logistic Regression,M4,60,0.9333,0.9118,0.9688,0.9394
+Naive Bayes,M0,60,0.9333,0.9118,0.9688,0.9394
+Naive Bayes,M1,60,0.9167,0.9091,0.9375,0.9231
+Naive Bayes,M2,60,0.9167,0.9355,0.9062,0.9206
+Naive Bayes,M3,60,0.9167,0.9355,0.9062,0.9206
+Naive Bayes,M4,60,0.9167,0.9355,0.9062,0.9206
+SO-CAL (M2 Baseline),M2,60,0.75,0.7429,0.8125,0.7761
+SO-CAL (M4 Anaphora+RST),M4,60,0.7667,0.7368,0.875,0.8

@@ -1,0 +1,62 @@
+Category,Feature,Weight
+Linguistic Feature,rst_weighted_polarity_density,0.6808
+Linguistic Feature,rst_weighted_neg_density,-0.4989
+Linguistic Feature,rst_weighted_neg_excess_density,-0.4074
+Linguistic Feature,ana_salient_neg_density,-0.3128
+Linguistic Feature,ana_salient_net_density,0.3065
+Linguistic Feature,rst_weighted_pos_excess_density,0.2733
+Linguistic Feature,rst_weighted_pos_density,0.1818
+Linguistic Feature,ana_salient_neg_excess_density,-0.1803
+Linguistic Feature,ana_salient_pos_excess_density,0.1261
+Linguistic Feature,ana_resolved_pronoun_density,-0.1044
+Linguistic Feature,rst_nucleus_pos_density,0.0722
+Linguistic Feature,rst_nucleus_pos_excess_density,0.0607
+Linguistic Feature,rst_satellite_pos_density,-0.049
+Linguistic Feature,rst_nucleus_neg_excess_density,-0.0397
+Linguistic Feature,rst_nucleus_neg_density,-0.0281
+Linguistic Feature,lex_polarity_density,0.0255
+Linguistic Feature,rst_satellite_neg_density,0.0251
+Linguistic Feature,shift_density,0.0203
+Linguistic Feature,lex_neg_count_density,-0.0198
+Linguistic Feature,lex_neg_density,-0.0198
+Linguistic Feature,lex_neg_excess_density,-0.0161
+Linguistic Feature,shift_neg_density,-0.0156
+Linguistic Feature,lex_total_density,-0.0141
+Linguistic Feature,shift_neg_excess_density,-0.0128
+Linguistic Feature,shift_abs_density,-0.011
+Linguistic Feature,lex_pos_excess_density,0.0093
+Linguistic Feature,shift_pos_excess_density,0.0075
+Linguistic Feature,ana_salient_pos_density,-0.0064
+Linguistic Feature,lex_pos_count_density,0.0057
+Linguistic Feature,lex_pos_density,0.0057
+Linguistic Feature,shift_pos_density,0.0047
+Top Positive Lexical,UNI_see,0.2827
+Top Positive Lexical,UNI_performance,0.2372
+Top Positive Lexical,UNI_job,0.2305
+Top Positive Lexical,UNI_yet,0.2258
+Top Positive Lexical,UNI_very,0.2193
+Top Positive Lexical,UNI_as,0.2138
+Top Positive Lexical,UNI_back,0.2119
+Top Positive Lexical,UNI_great,0.2021
+Top Positive Lexical,UNI_also,0.1977
+Top Positive Lexical,UNI_fun,0.1942
+Top Positive Lexical,UNI_overall,0.1828
+Top Positive Lexical,UNI_take,0.1794
+Top Positive Lexical,UNI_war,0.1762
+Top Positive Lexical,UNI_excellent,0.1731
+Top Positive Lexical,UNI_fine,0.1717
+Top Negative Lexical,UNI_should,-0.1953
+Top Negative Lexical,UNI_script,-0.2004
+Top Negative Lexical,UNI_here,-0.2047
+Top Negative Lexical,UNI_on,-0.2057
+Top Negative Lexical,BI_to_be,-0.2113
+Top Negative Lexical,UNI_boring,-0.2133
+Top Negative Lexical,UNI_unfortunately,-0.2196
+Top Negative Lexical,BI_a_a,-0.2246
+Top Negative Lexical,UNI_attempt,-0.2624
+Top Negative Lexical,UNI_look,-0.263
+Top Negative Lexical,UNI_any,-0.2664
+Top Negative Lexical,UNI_nothing,-0.3006
+Top Negative Lexical,UNI_only,-0.3131
+Top Negative Lexical,UNI_waste,-0.3161
+Top Negative Lexical,UNI_bad,-0.6137
